@@ -20,22 +20,22 @@
   },
   "rest-api": {
     "title": "RESTful API",
-    "href": "https://dev-docs.metafoxapp.com/rest-api",
+    "href": "https://dev-docs.phpfox.com/rest-api",
     "newWindow": true
   },
   "postman": {
     "title": "Postman Collection",
-    "href": "https://dev-docs.metafoxapp.com/rest-api/collection.json",
+    "href": "https://dev-docs.phpfox.com/rest-api/collection.json",
     "newWindow": true
   },
   "open-api": {
     "title": "OpenAPI Spec",
-    "href": "https://dev-docs.metafoxapp.com/rest-api/openapi.yaml",
+    "href": "https://dev-docs.phpfox.com/rest-api/openapi.yaml",
     "newWindow": true
   },
   "php-api": {
     "title": "Class References",
-    "href": "https://dev-docs.metafoxapp.com/php-api",
+    "href": "https://dev-docs.phpfox.com/php-api",
     "newWindow": true
   },
   "---3": {
